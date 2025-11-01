@@ -1,0 +1,9 @@
+.user-container{
+    background-color: rgb(232, 232, 230);
+    padding: 25px;
+
+}
+#user-img{
+    height:7%;
+    width: 50%;
+}

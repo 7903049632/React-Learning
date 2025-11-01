@@ -1,0 +1,17 @@
+.heading{
+    color:red;
+}
+.img{
+    width: 200px;
+}
+
+.card{
+    border: 2px solid grey;
+    width: 200px;
+    margin: 5px;
+    box-shadow: 1px 1px 1px 1px solid rgb(224, 219, 219);
+}
+
+.textwrap{
+    padding: 10px;
+}
